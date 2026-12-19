@@ -2,7 +2,7 @@
 
 An in-house backtesting engine for Indian index options and futures, built to run on NSE end-of-day data. It is independent of any UI, and a thin FastAPI + React page sits on top of it.
 
-**Read this first.** Every result is *daily-bar based*: one bar per day, decisions at the 15:30 close, orders filled at the next day's open, stops tested against the day's high. Nothing intraday is tested. No result has been reconciled against StockMock or a broker, and no result is evidence that a strategy works. Details are in the validation report (as of 19 Dec 2026).
+**Read this first.** Every result is *daily-bar based*: one bar per day, decisions at the 15:30 close, orders filled at the next day's open, stops tested against the day's high. Nothing intraday is tested. No result has been reconciled against StockMock or a broker, and no result is evidence that a strategy works.
 
 ## What is in it
 
@@ -25,7 +25,7 @@ python -m venv .venv
 copy .env.example .env
 ```
 
-Edit `.env` and set `BT_DATA_ROOT` to a local folder for your data. Never commit `.env`. The data itself (NSE end-of-day files, Parquet tables, run outputs) is **not** in this repository.
+Edit `.env` and set `BT_DATA_ROOT` to a local folder for your data. Never commit `.env`. The data itself (NSE end-of-day files, Parquet tables, run outputs) is **not** in this repository, and neither is the spot table `reference/spot_NIFTY.csv`, which is derived from NSE files. Build it from your own NSE files with `scripts\extract_spot.py` (see `--help`).
 
 Use `npm.cmd`, not `npm`, for the UI.
 
@@ -72,11 +72,11 @@ Brokerage is an assumption set per run (20 per order was used for every reported
 ## Known issues and not done
 
 - Not reconciled against StockMock or a broker.
-- Historical ingestion from Kite or Groww (MVP item 2) is not done. The Groww loader code has never been run against the real service.
+- Historical ingestion from Kite or Groww is not done. The Groww loader code has never been run against the real service.
 - Only 3 of 40 futures trades have been rebuilt by hand. The Iron Fly stop variants other than exit-all (wing-stays, no stop) have not been re-run on the 28-month data.
 - The UI is local only, has no login, runs Iron Fly and Iron Condor only (no futures), and a run killed mid-way stays RUNNING.
 - Strategy results are single untuned parameter sets with no out-of-sample test.
-- MVP items 3, 4, 9, 13 and 14 are in progress. See `docs/PROJECT_STATUS.md` and the tracker.
+- Some planned items (candle-based runs, the broader strategy set) are still in progress.
 
 ## Rules this project follows
 
