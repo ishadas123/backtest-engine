@@ -1,0 +1,6 @@
+date,is_trading_day,session_start,session_end,note
+2021-03-30,true,09:15,15:30,"Regular trading day (Nifty daily bar exists on TradingView, close 14845.10). NSE F&O end-of-day file returned 404: option and futures prices are MISSING for this day"
+2021-11-04,false,,,"Diwali Muhurat evening session only (TradingView bar starts 18:00 IST); regular session not held; excluded"
+2022-10-24,false,,,"Diwali Muhurat evening session only (TradingView bar starts 18:15 IST); regular session not held; excluded"
+2024-11-01,false,,,"Diwali Muhurat evening session only (TradingView bar starts 18:00 IST); regular session not held; excluded"
+2025-10-21,false,,,"Diwali Muhurat session only (TradingView bar starts 13:45 IST); regular session not held; excluded"

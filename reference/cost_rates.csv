@@ -1,0 +1,35 @@
+effective_from,effective_to,segment,component,rate,unit,source_note
+2021-01-01,2022-07-26,FUT,STT_SELL,0.01,PCT_OF_TURNOVER,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; old rate per Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)"
+2022-07-27,2023-03-31,FUT,STT_SELL,0.01,PCT_OF_TURNOVER,ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; old rate per Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)
+2023-04-01,2024-09-30,FUT,STT_SELL,0.0125,PCT_OF_TURNOVER,Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)
+2024-10-01,2026-03-31,FUT,STT_SELL,0.02,PCT_OF_TURNOVER,"Zerodha bulletin 28 Sep 2024 (NSE/FA/64323, from 1 Oct 2024); 'up to 31 Mar 2026' column of NSE circular NSE/FATAX/73524 dated 31 Mar 2026"
+2026-04-01,,FUT,STT_SELL,0.05,PCT_OF_TURNOVER,NSE circular NSE/FATAX/73524 dated 31 Mar 2026
+2021-01-01,2022-07-26,OPT,STT_SELL,0.05,PCT_OF_TURNOVER,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; old rate per Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)"
+2022-07-27,2023-03-31,OPT,STT_SELL,0.05,PCT_OF_TURNOVER,ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; old rate per Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)
+2023-04-01,2024-09-30,OPT,STT_SELL,0.0625,PCT_OF_TURNOVER,Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)
+2024-10-01,2026-03-31,OPT,STT_SELL,0.10,PCT_OF_TURNOVER,"Zerodha bulletin 28 Sep 2024 (NSE/FA/64323, from 1 Oct 2024); 'up to 31 Mar 2026' column of NSE circular NSE/FATAX/73524 dated 31 Mar 2026"
+2026-04-01,,OPT,STT_SELL,0.15,PCT_OF_TURNOVER,NSE circular NSE/FATAX/73524 dated 31 Mar 2026
+2021-01-01,2022-07-26,NSE_FUT,EXCH_TXN,0.002,PCT_OF_TURNOVER,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; old rate per Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)"
+2022-07-27,2023-03-31,NSE_FUT,EXCH_TXN,0.002,PCT_OF_TURNOVER,ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; old rate per Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)
+2023-04-01,2024-03-31,NSE_FUT,EXCH_TXN,0.0019,PCT_OF_TURNOVER,Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023); NSE circular NSE/FA/56129 dated 24 Mar 2023 (1.90 per lakh)
+2024-04-01,2024-09-30,NSE_FUT,EXCH_TXN,0.00188,PCT_OF_TURNOVER,Zerodha bulletin 15 Mar 2024 (NSE charges from 1 Apr 2024)
+2024-10-01,2026-02-28,NSE_FUT,EXCH_TXN,0.00173,PCT_OF_TURNOVER,"Zerodha bulletin 28 Sep 2024 (NSE/FA/64323, from 1 Oct 2024)"
+2026-03-01,,NSE_FUT,EXCH_TXN,0.00183,PCT_OF_TURNOVER,NSE circular NSE/FA/73061 dated 27 Feb 2026 and Zerodha pricing page
+2021-01-01,2022-07-26,NSE_OPT,EXCH_TXN,0.053,PCT_OF_TURNOVER,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; old rate per Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)"
+2022-07-27,2023-03-31,NSE_OPT,EXCH_TXN,0.053,PCT_OF_TURNOVER,ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; old rate per Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023)
+2023-04-01,2024-03-31,NSE_OPT,EXCH_TXN,0.05,PCT_OF_TURNOVER,Zerodha bulletin 3 Apr 2023 (revision from 1 Apr 2023); NSE circular NSE/FA/56129 dated 24 Mar 2023 (50 per lakh premium)
+2024-04-01,2024-09-30,NSE_OPT,EXCH_TXN,0.0495,PCT_OF_TURNOVER,Zerodha bulletin 15 Mar 2024 (NSE charges from 1 Apr 2024)
+2024-10-01,2026-02-28,NSE_OPT,EXCH_TXN,0.03503,PCT_OF_TURNOVER,"Zerodha bulletin 28 Sep 2024 (NSE/FA/64323, from 1 Oct 2024)"
+2026-03-01,,NSE_OPT,EXCH_TXN,0.03553,PCT_OF_TURNOVER,NSE circular NSE/FA/73061 dated 27 Feb 2026 and Zerodha pricing page
+2021-01-01,2022-07-26,FUT,SEBI_FEE,0.0001,PCT_OF_TURNOVER,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; Rs 10 per crore"
+2022-07-27,,FUT,SEBI_FEE,0.0001,PCT_OF_TURNOVER,"ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; NSE page 'SEBI Turnover Fees, STT and other levies' and Zerodha pricing (Rs 10 per crore)"
+2021-01-01,2022-07-26,OPT,SEBI_FEE,0.0001,PCT_OF_TURNOVER,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; Rs 10 per crore"
+2022-07-27,,OPT,SEBI_FEE,0.0001,PCT_OF_TURNOVER,"ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; NSE page 'SEBI Turnover Fees, STT and other levies' and Zerodha pricing (Rs 10 per crore)"
+2021-01-01,2022-07-26,FUT,STAMP_BUY,0.002,PCT_OF_TURNOVER,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; stamp duty on buy side"
+2022-07-27,,FUT,STAMP_BUY,0.002,PCT_OF_TURNOVER,"ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; Zerodha pricing page; NSE page (futures 0.002 percent, buyer)"
+2021-01-01,2022-07-26,OPT,STAMP_BUY,0.003,PCT_OF_TURNOVER,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; stamp duty on buy side"
+2022-07-27,,OPT,STAMP_BUY,0.003,PCT_OF_TURNOVER,"ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; Zerodha pricing page; NSE page (futures 0.002 percent, buyer)"
+2021-01-01,2022-07-26,FUT,GST,18,PCT_OF_CHARGES,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; GST on brokerage + SEBI + transaction charges"
+2022-07-27,,FUT,GST,18,PCT_OF_CHARGES,ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; Zerodha charges page (18 percent on brokerage + SEBI charges + transaction charges)
+2021-01-01,2022-07-26,OPT,GST,18,PCT_OF_CHARGES,"UNVERIFIED start: rate is documented for Jul 2022 and after, not for this earlier period; GST on brokerage + SEBI + transaction charges"
+2022-07-27,,OPT,GST,18,PCT_OF_CHARGES,ICICI Direct 'Taxes and Charges Explained' doc dated 27 Jul 2022; Zerodha charges page (18 percent on brokerage + SEBI charges + transaction charges)
